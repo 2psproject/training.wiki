@@ -11,9 +11,9 @@ https://github.com/2psproject/training
 リポジトリに登録します。
 
 **Description:**
-annotationを活用したAOP
-jdbcDaoSupport クラスにてDB連携
-SpringMVC開発＆トランザクション処理
+* annotationを活用したAOP
+* jdbcDaoSupport クラスにてDB連携
+* SpringMVC開発＆トランザクション処理
 
 ### Maven の入手とインストール
 http://maven.apache.org/
